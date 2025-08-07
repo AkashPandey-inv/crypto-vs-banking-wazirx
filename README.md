@@ -35,6 +35,4 @@ The complete PDF report is available in this repository.
 📥 [Download Report](./Akash_Field_Project.pdf)
 
 ---
-## 📬 Connect With Me
-🔗 [LinkedIn – Akash Pandey](#)  
-📫 Email: your.email@example.com
+
